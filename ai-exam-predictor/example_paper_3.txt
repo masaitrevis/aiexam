@@ -1,0 +1,17 @@
+REVISION QUESTIONS - SOFTWARE ENGINEERING
+
+1. Explain the Software Development Life Cycle (SDLC) and its phases.
+2. What is requirements engineering? Describe the process of gathering and analyzing requirements.
+3. Discuss software design patterns. Explain Singleton, Factory, and Observer patterns with examples.
+4. What is unit testing? Why is it important and how does it differ from integration testing?
+5. Explain continuous integration and continuous deployment (CI/CD).
+6. What is object-oriented design? Discuss encapsulation, inheritance, and polymorphism.
+7. Describe the Model-View-Controller (MVC) architecture pattern.
+8. What is API design? Discuss RESTful API principles and best practices.
+9. Explain database indexing and its impact on query performance.
+10. What is cloud computing? Compare IaaS, PaaS, and SaaS.
+11. Discuss cybersecurity fundamentals: encryption, authentication, and authorization.
+12. What is machine learning? Explain supervised vs unsupervised learning.
+13. Describe neural networks and their applications in image recognition.
+14. What is blockchain technology? Explain how it ensures data integrity.
+15. Discuss ethical considerations in AI and data privacy regulations.

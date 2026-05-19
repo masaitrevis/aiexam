@@ -1,0 +1,20 @@
+MID-TERM EXAMINATION - DATA STRUCTURES
+========================================
+
+Instructions: Answer ALL questions. Each question carries equal marks.
+
+Q1. Explain the difference between an array and a linked list. Discuss the time complexity of insertion and deletion operations in both data structures.
+
+Q2. What is a stack? Describe its LIFO principle and give two real-world applications of stacks.
+
+Q3. Define a queue. Explain how queues are used in operating systems for process scheduling. Compare circular queues with linear queues.
+
+Q4. Describe binary search trees (BST). How is a BST different from a regular binary tree? Explain the process of searching for an element in a BST.
+
+Q5. What is hashing? Explain collision resolution techniques: chaining and open addressing. When would you prefer one over the other?
+
+Q6. Discuss graph data structures. Explain adjacency matrix vs adjacency list representations. What are the applications of graphs in real life?
+
+Q7. Explain dynamic programming with the Fibonacci sequence example. How does memoization improve performance?
+
+Q8. What is Big O notation? Analyze the time complexity of the following: linear search, binary search, bubble sort, and merge sort.

@@ -1,0 +1,35 @@
+COMPUTER SCIENCE FINAL EXAMINATION
+=====================================
+Time: 3 Hours | Total Marks: 100
+
+SECTION A: Answer ALL questions (40 Marks)
+
+1. (a) Define recursion and explain how it differs from iteration. [5 marks]
+   (b) Write a recursive function to calculate the factorial of a number. [5 marks]
+
+2. (a) Explain the concept of binary trees and their applications in computer science. [6 marks]
+   (b) Describe the process of binary tree traversal (in-order, pre-order, post-order). [4 marks]
+
+3. (a) What is normalization in database design? Explain 1NF, 2NF, and 3NF. [6 marks]
+   (b) Differentiate between INNER JOIN and LEFT JOIN with examples. [4 marks]
+
+4. (a) Discuss the advantages and disadvantages of object-oriented programming. [5 marks]
+   (b) Explain polymorphism with a practical example in Java or Python. [5 marks]
+
+SECTION B: Answer ANY THREE questions (60 Marks)
+
+5. (a) Explain the OSI model and describe the function of each layer. [10 marks]
+   (b) Compare TCP and UDP protocols highlighting their differences. [5 marks]
+   (c) What is the role of IP addressing in network communication? [5 marks]
+
+6. (a) Define SQL injection and explain how to prevent it in web applications. [8 marks]
+   (b) Describe the ACID properties of database transactions. [7 marks]
+   (c) Write an SQL query to find the second highest salary in a table. [5 marks]
+
+7. (a) Explain recursion with stack overflow considerations. [8 marks]
+   (b) Implement a binary search algorithm and analyze its time complexity. [7 marks]
+   (c) Compare merge sort and quick sort in terms of efficiency. [5 marks]
+
+8. (a) Discuss the principles of software engineering. [8 marks]
+   (b) Explain agile methodology and its advantages over waterfall. [7 marks]
+   (c) What is version control and why is Git important? [5 marks]
